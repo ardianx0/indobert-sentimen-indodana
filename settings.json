@@ -1,0 +1,15 @@
+{
+  "model_id": "ard-ian12/indobert-sentimen-indodana",
+  "max_len": 128,
+  "temperature": 0.9500000000000004,
+  "threshold": 0.65,
+  "metrics": {
+    "accuracy": 0.9277566539923955,
+    "macro_precision": 0.924845621257485,
+    "macro_recall": 0.9203554842392729,
+    "macro_f1": 0.9224991954464206,
+    "test_loss": 0.2074547166946723,
+    "val_loss": 0.2028324469187414,
+    "n_test": 1052
+  }
+}
